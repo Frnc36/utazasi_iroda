@@ -1,12 +1,19 @@
+body{
+    background-image: url(kepek/background.jfif);
+}
+
 main{
     width: 70%;
     margin: auto auto;
     display: grid;
     grid-template-columns: 1fr 2fr;
     grid-template-areas: 
-    'h h h'
-    'n n n';
-    background-image: url(kepek/background.jfif);
+    'h h'
+    'n n'
+    'ar as'
+    'fo fo';
+
+    background-repeat: no-repeat;
 }
 
 header{
@@ -21,4 +28,105 @@ header h1{
 
 nav{
     grid-area: n;
+    padding: 15px;
+    background-color: #008D88;
+    color: white;
+    
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+   
+    
+}
+
+nav ul li{
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul{
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+article{
+    grid-area: ar;
+    border: solid 1px white;
+    border-radius: 15px;
+    background-color: white;
+    width: 90%;
+    height: 70%;
+    margin: 15px;
+}
+
+article h2{
+    text-align: center;
+}
+
+article img{
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    border: solid 1px white;
+    border-radius: 15px;
+    
+}
+
+article p a{
+    border: solid 1px #CCCCCC;
+    border-radius: 15px;
+    background-color: #CCCCCC;
+    padding: 10px;
+    color: #0095A5;
+    text-decoration: none;
+}
+
+article p{
+    text-align: center;
+}
+
+aside{
+    grid-area: as;
+    border: solid 1px white;
+    border-radius: 15px;
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+}
+
+aside h2{
+    text-transform: uppercase;
+}
+
+aside #datum{
+    font-weight: bolder;
+}
+
+aside #keret{
+    border: solid 1px #CCCCCC;
+    border-radius: 15px;
+    background-color: #CCCCCC;
+    padding: 10px;
+    color: #0095A5;
+    width: 75%;
+}
+
+aside img{
+    width: 100%;
+    height: 40%;
+    border-radius: 15px;
+}
+
+footer{
+    grid-area: fo;
+    background-color: #008D88;
+}
+
+footer p{
+    text-align: center;
+    color: #F5F5DC;
 }
